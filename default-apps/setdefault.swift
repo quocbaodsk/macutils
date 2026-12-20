@@ -20,7 +20,7 @@
 import AppKit
 import UniformTypeIdentifiers
 
-let defaultExts = ["json", "md", "php", "js", "ts", "xml", "toml", "yaml", "sql", "zsh"]
+let defaultExts = ["json", "md", "php", "js", "ts", "xml", "toml", "yaml", "sql", "ini", "zsh"]
 
 let args = Array(CommandLine.arguments.dropFirst())
 let usage = """
